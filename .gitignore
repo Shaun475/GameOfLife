@@ -10,3 +10,4 @@ impl/
 *~
 .vscode/
 .idea/
+.server_logs/
